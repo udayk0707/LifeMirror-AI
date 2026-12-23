@@ -1,0 +1,34 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# Playwright local files
+.playwright-mcp/
+
+# Diary exports
+LifeMirror_My_Diary.pdf
+LifeMirror_My_Diary.csv
